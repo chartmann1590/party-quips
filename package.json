@@ -23,7 +23,7 @@
     "react": "^19.3.0",
     "react-dom": "^19.3.0",
     "react-qr-code": "^2.0.15",
-    "react-router-dom": "^7.18.4",
+    "react-router-dom": "^7.18.8",
     "stripe": "^23.0.0",
     "zustand": "^5.0.15"
   },
